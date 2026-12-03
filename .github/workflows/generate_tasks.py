@@ -30,7 +30,7 @@ extVersions = [
     # swow ci branch
     ("swow", "ci", "8.1", None),
     # swow
-    ("swow", "v2.0.0", "8.1", "8.6"),
+    ("swow", "v2.2.0", "8.1", "8.6"),
 ]
 
 
